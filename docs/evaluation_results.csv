@@ -1,0 +1,12 @@
+document,question,expected_terms,answer,latency_seconds,term_coverage,retrieval_hit,groundedness,sources
+contrato_servicios_profesionales.pdf,¿Cuál es el monto total de honorarios?,"s/ 12,000","Según el documento, EL CONTRATANTE pagará a EL PROVEEDOR un monto total de S/ 12,000 por todo
+el servicio, dividido en doce pagos mensuales de S/ 1,000.",0.003781,1.0,1.0,1.0,eee4f1ac2887edc8-0002 | eee4f1ac2887edc8-0001
+contrato_servicios_profesionales.pdf,¿Cuál es el plazo de vigencia del contrato?,1 de enero de 2026; 31 de diciembre de 2026,"Según el documento, El contrato inicia el 1 de enero de 2026 y culmina el 31 de diciembre de 2026,
+salvo renovación escrita firmada por ambas partes.",0.005505,1.0,1.0,1.0,eee4f1ac2887edc8-0001 | eee4f1ac2887edc8-0002
+contrato_servicios_profesionales.pdf,¿Con cuántos días de anticipación se puede terminar el contrato?,15 días,"Según el documento, Cualquiera de las partes podrá resolver el contrato comunicando
+su decisión por escrito con 15 días de anticipación.",0.004586,1.0,1.0,1.0,eee4f1ac2887edc8-0002 | eee4f1ac2887edc8-0001
+politica_proteccion_datos.pdf,¿Para qué se usan los datos personales?,evaluar solicitudes; gestionar servicios; cumplir obligaciones legales,"Según el documento, Los datos personales se usan para evaluar solicitudes, gestionar servicios,
+cumplir obligaciones legales, responder comunicaciones y mantener registros internos
+relacionados con la prestación del servicio.",0.004351,1.0,1.0,1.0,979abd0aae68416d-0001 | 979abd0aae68416d-0002
+politica_proteccion_datos.pdf,¿Dónde se resolverán las controversias?,lima,"Según el documento, Las controversias vinculadas con esta política serán atendidas en Lima,
+Perú, conforme a la normativa peruana de protección de datos personales.",0.004775,1.0,1.0,1.0,979abd0aae68416d-0002 | 979abd0aae68416d-0001

@@ -1,0 +1,10 @@
+# Optional local AI backends. They improve semantic retrieval/generation but may
+# download large model files on first use.
+sentence-transformers>=3,<6
+transformers>=4.44,<6
+torch>=2.4,<4
+
+# FAISS CPU wheels are easiest on Linux/macOS. On Windows, use conda or WSL if
+# pip cannot find a compatible wheel.
+faiss-cpu>=1.8,<2
+

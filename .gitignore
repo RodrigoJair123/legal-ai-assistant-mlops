@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+kaggle.json
+**/kaggle.json
+*.pem
+*.key
+
+# Runtime data
+data/raw/[0-9a-f]*_*.pdf
+data/processed/*.txt
+data/vector_store/*
+!data/vector_store/.gitkeep
+monitoring/mlruns/
+mlruns/
+monitoring/mlflow.db
+monitoring/mlflow.db-*
+monitoring/last_metrics.json
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/

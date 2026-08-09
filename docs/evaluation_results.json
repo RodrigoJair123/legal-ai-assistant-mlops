@@ -1,0 +1,69 @@
+{
+  "description": "Evaluación académica local de recuperación y respuestas RAG.",
+  "metrics": {
+    "questions_evaluated": 5,
+    "retrieval_precision": 1.0,
+    "answer_relevance": 1.0,
+    "groundedness": 1.0,
+    "correct_answer_rate": 1.0,
+    "average_latency_seconds": 0.0046,
+    "total_evaluation_seconds": 0.09334
+  },
+  "cases": [
+    {
+      "document": "contrato_servicios_profesionales.pdf",
+      "question": "¿Cuál es el monto total de honorarios?",
+      "expected_terms": "s/ 12,000",
+      "answer": "Según el documento, EL CONTRATANTE pagará a EL PROVEEDOR un monto total de S/ 12,000 por todo\nel servicio, dividido en doce pagos mensuales de S/ 1,000.",
+      "latency_seconds": 0.003781,
+      "term_coverage": 1.0,
+      "retrieval_hit": 1.0,
+      "groundedness": 1.0,
+      "sources": "eee4f1ac2887edc8-0002 | eee4f1ac2887edc8-0001"
+    },
+    {
+      "document": "contrato_servicios_profesionales.pdf",
+      "question": "¿Cuál es el plazo de vigencia del contrato?",
+      "expected_terms": "1 de enero de 2026; 31 de diciembre de 2026",
+      "answer": "Según el documento, El contrato inicia el 1 de enero de 2026 y culmina el 31 de diciembre de 2026,\nsalvo renovación escrita firmada por ambas partes.",
+      "latency_seconds": 0.005505,
+      "term_coverage": 1.0,
+      "retrieval_hit": 1.0,
+      "groundedness": 1.0,
+      "sources": "eee4f1ac2887edc8-0001 | eee4f1ac2887edc8-0002"
+    },
+    {
+      "document": "contrato_servicios_profesionales.pdf",
+      "question": "¿Con cuántos días de anticipación se puede terminar el contrato?",
+      "expected_terms": "15 días",
+      "answer": "Según el documento, Cualquiera de las partes podrá resolver el contrato comunicando\nsu decisión por escrito con 15 días de anticipación.",
+      "latency_seconds": 0.004586,
+      "term_coverage": 1.0,
+      "retrieval_hit": 1.0,
+      "groundedness": 1.0,
+      "sources": "eee4f1ac2887edc8-0002 | eee4f1ac2887edc8-0001"
+    },
+    {
+      "document": "politica_proteccion_datos.pdf",
+      "question": "¿Para qué se usan los datos personales?",
+      "expected_terms": "evaluar solicitudes; gestionar servicios; cumplir obligaciones legales",
+      "answer": "Según el documento, Los datos personales se usan para evaluar solicitudes, gestionar servicios,\ncumplir obligaciones legales, responder comunicaciones y mantener registros internos\nrelacionados con la prestación del servicio.",
+      "latency_seconds": 0.004351,
+      "term_coverage": 1.0,
+      "retrieval_hit": 1.0,
+      "groundedness": 1.0,
+      "sources": "979abd0aae68416d-0001 | 979abd0aae68416d-0002"
+    },
+    {
+      "document": "politica_proteccion_datos.pdf",
+      "question": "¿Dónde se resolverán las controversias?",
+      "expected_terms": "lima",
+      "answer": "Según el documento, Las controversias vinculadas con esta política serán atendidas en Lima,\nPerú, conforme a la normativa peruana de protección de datos personales.",
+      "latency_seconds": 0.004775,
+      "term_coverage": 1.0,
+      "retrieval_hit": 1.0,
+      "groundedness": 1.0,
+      "sources": "979abd0aae68416d-0002 | 979abd0aae68416d-0001"
+    }
+  ]
+}

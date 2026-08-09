@@ -1,0 +1,42 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: legal-ai-assistant
+  labels:
+    app: legal-ai-assistant
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: legal-ai-assistant
+  template:
+    metadata:
+      labels:
+        app: legal-ai-assistant
+    spec:
+      containers:
+        - name: legal-ai-assistant
+          image: legal-ai-assistant:latest
+          imagePullPolicy: IfNotPresent
+          ports:
+            - containerPort: 8000
+          env:
+            - name: ENVIRONMENT
+              value: "kubernetes"
+            - name: EMBEDDING_BACKEND
+              value: "auto"
+            - name: GENERATION_BACKEND
+              value: "heuristic"
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 5
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 8000
+            initialDelaySeconds: 15
+            periodSeconds: 20
+
